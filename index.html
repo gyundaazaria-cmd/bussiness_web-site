@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airaza Graphic Solution | IT & Cyber Security Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- CSS YA KISASA (IWEKE HAPA HAPA) --- */
+        :root {
+            --dark-blue: #00122e;
+            --accent-blue: #007bff;
+            --glass: rgba(255, 255, 255, 0.05);
+            --transition: all 0.4s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { background-color: var(--dark-blue); color: white; scroll-behavior: smooth; overflow-x: hidden; }
+
+        /* Header & Banner */
+        .top-banner {
+            background: #000; padding: 10px; font-size: 14px; text-align: center;
+            border-bottom: 1px solid var(--accent-blue); display: flex; justify-content: space-between; padding: 10px 50px;
+        }
+
+        header {
+            position: sticky; top: 0; background: rgba(0, 18, 46, 0.95);
+            backdrop-filter: blur(10px); padding: 20px 50px; z-index: 1000;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--glass);
+        }
+
+        .logo { font-weight: 700; font-size: 22px; color: var(--accent-blue); display: flex; align-items: center; }
+        .logo-box { background: var(--accent-blue); color: white; padding: 5px 10px; border-radius: 5px; margin-right: 10px; }
+
+        /* Layout */
+        .wrapper { display: flex; }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px; height: 100vh; position: fixed; background: rgba(0,0,0,0.2);
+            padding: 40px 20px; border-right: 1px solid var(--glass);
+        }
+
+        .sidebar ul { list-style: none; }
+        .sidebar ul li { margin-bottom: 20px; }
+        .sidebar ul li a { 
+            color: #aaa; text-decoration: none; font-size: 16px; transition: var(--transition);
+            display: block; padding: 10px; border-radius: 8px;
+        }
+
+        .sidebar ul li a:hover { 
+            color: white; background: var(--accent-blue); padding-left: 20px;
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-content { margin-left: 260px; padding: 40px; width: 100%; }
+
+        section { padding: 80px 0; border-bottom: 1px solid var(--glass); }
+
+        h2 { font-size: 32px; margin-bottom: 30px; border-left: 5px solid var(--accent-blue); padding-left: 15px; }
+
+        /* Grid System */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+
+        .card { 
+            background: var(--glass); padding: 30px; border-radius: 20px; 
+            border: 1px solid rgba(255,255,255,0.1); transition: var(--transition);
+        }
+
+        .card:hover { 
+            transform: translateY(-10px); background: rgba(0, 123, 255, 0.1); 
+            border-color: var(--accent-blue);
+        }
+
+        .badge { background: var(--accent-blue); color: white; padding: 5px 12px; border-radius: 50px; font-size: 12px; display: inline-block; margin-bottom: 15px; }
+
+        /* Footer */
+        footer { 
+            margin-left: 260px; background: #000; padding: 50px; text-align: center;
+            border-top: 2px solid var(--accent-blue);
+        }
+
+        .contact-info { margin-top: 20px; color: #aaa; }
+        .contact-info strong { color: var(--accent-blue); }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">
+        <span>KARIBU TUNAKUFUNGULIA DUNIA</span>
+        <div class="lang">Language: <strong>SW / EN</strong></div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <div class="logo-box">AGS</div> Airaza Graphic Solution
+        </div>
+    </header>
+
+    <div class="wrapper">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#home">Mwanzo</a></li>
+                <li><a href="#huduma">Huduma Zetu</a></li>
+                <li><a href="#kazi">Kazi Zetu</a></li>
+                <li><a href="#sifa">Sifa Zetu</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#mawasiliano">Mawasiliano</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            
+            <section id="home">
+                <h1 style="font-size: 50px;">Ubora na <span style="color:var(--accent-blue)">Usalama</span> wa IT</h1>
+                <p style="font-size: 18px; color: #ccc; margin-top: 15px;">Tunatengeneza suluhisho za kiteknolojia zinazofungua fursa za biashara yako duniani kote.</p>
+            </section>
+
+            <section id="huduma">
+                <h2>Huduma Zetu</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Cyber Security</h3>
+                        <p>Ulinzi wa mifumo na data dhidi ya mashambulizi ya kidijitali.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Graphic Design</h3>
+                        <p>Ubunifu wa kisasa wa nembo na chapa za kampuni.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="kazi">
+                <h2>Kazi Zetu</h2>
+                <div class="grid">
+                    <div class="card">
+                        <div class="badge">Success</div>
+                        <h3>Web Portal</h3>
+                        <p>Tumesanifu mifumo ya usimamizi wa data kwa makampuni makubwa.</p>
+                    </div>
+                    <div class="card">
+                        <div class="badge">Live</div>
+                        <h3>Branding Project</h3>
+                        <p>Kazi ya Logo na Branding ya Airaza imekuwa mfano wa ubunifu.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sifa">
+                <h2>Sifa Zetu</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h4 style="color:var(--accent-blue)">Uaminifu</h4>
+                        <p>Kazi zetu zinafanyika kwa uwazi na uaminifu mkuu.</p>
+                    </div>
+                    <div class="card">
+                        <h4 style="color:var(--accent-blue)">Ubunifu</h4>
+                        <p>Hatuigizi, tunatengeneza kitu kipya kila siku.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="location">
+                <h2>Location</h2>
+                <div class="card">
+                    <h3>Babati Mjini</h3>
+                    <p>Tunapatikana mkoani Manyara, katikati ya mji wa Babati. Karibuni sana ofisini kwetu.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p><strong>www.airaza.co.tz</strong></p>
+        <div class="contact-info">
+            <p>Email: <strong>gyundaazaria@gmail.com</strong></p>
+            <p>Simu: <strong>0690970529</strong></p>
+        </div>
+        <p style="margin-top:20px; font-size:12px; opacity:0.5;">&copy; 2026 Airaza Graphic Solution</p>
+    </footer>
+
+</body>
+</html>
